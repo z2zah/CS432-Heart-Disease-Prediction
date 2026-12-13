@@ -26,6 +26,7 @@ This project compares three supervised classification algorithms (**Decision Tre
 - `heart_disease_prediction.ipynb` - Complete executable Jupyter Notebook (EDA, preprocessing, 5-fold CV tuning, evaluation, and sample predictions)
 - `figures/` - Saved 300-DPI plots generated directly from the notebook
 - `report/CS432_Project_Report.docx` & `.pdf` - 6-page project report
+- `presentation/CS432_Heart_Disease_Presentation.pptx` & `.pdf` - 6-slide presentation deck
 - `requirements.txt` - Python dependencies
 
 ## How to Run
